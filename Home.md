@@ -1,6 +1,6 @@
 Welcome to the Dyde wiki!
 
-also see read
+also see readme
 
 Dy(namic) D(ata) E(volution)
 the process of developing a database thru the usage of the data. a design that evolves as the uses are added to the system.
